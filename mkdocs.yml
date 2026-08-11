@@ -1,0 +1,95 @@
+site_name: The Ten Avatars · BHIL Advisory Stack
+site_description: "Ten helpful avatars for AI-assisted knowledge production. Human-Directed. AI-Enabled. Commercially Tested."
+site_url: https://polymathwizard.github.io/BHIL-Ten-Avatars/
+repo_url: https://github.com/PolymathWizard/BHIL-Ten-Avatars
+repo_name: PolymathWizard/BHIL-Ten-Avatars
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Architecture:
+      - Overview: architecture/overview.md
+      - Shared Law: architecture/shared-law.md
+      - The Two Skins: architecture/two-skins.md
+      - Evidence Tiers: architecture/evidence-tiers.md
+      - Commercial Rationale: architecture/commercial-rationale.md
+  - Avatars:
+      - Index: avatars/index.md
+      - Envision: avatars/envision.md
+      - Originate: avatars/originate.md
+      - Observe: avatars/observe.md
+      - Detect: avatars/detect.md
+      - Verify: avatars/verify.md
+      - Adversary: avatars/adversary.md
+      - Orchestrate: avatars/orchestrate.md
+      - Synchronize: avatars/synchronize.md
+      - Commercialize (Proposed): avatars/commercialize.md
+      - Decide: avatars/decide.md
+  - Tournament:
+      - Integration: tournament/integration.md
+      - Avatar Postures: tournament/avatar-postures.md
+  - Frameworks:
+      - Index: frameworks/index.md
+      - FORGE: frameworks/forge.md
+      - MARGIN: frameworks/margin.md
+      - Candidate Queue: frameworks/candidates.md
+  - Invocations: invocations.md
+  - Support:
+      - FAQ: support/faq.md
+      - Glossary: support/glossary.md
+      - Choosing a Deployment: support/choosing-a-deployment.md
+  - Canonical Specs:
+      - Advisory Stack Overview: specs/BHIL_Advisory_Stack.md
+      - MIMIR: specs/MIMIR_Persona_Spec.md
+      - HUGINN: specs/HUGINN_Persona_Spec.md
+      - MARGIN: specs/MARGIN_Persona_Spec.md
+      - DAEDALUS: specs/DAEDALUS_Persona_Spec.md
+      - FORGE: specs/FORGE_Framework_Spec.md
+      - WINTERMUTE: specs/WINTERMUTE_Persona_Spec.md
+      - VOIGHT-KAMPFF: specs/VOIGHT_KAMPFF_Persona_Spec.md
+      - TACHIKOMA: specs/TACHIKOMA_Persona_Spec.md
+      - LOKI: specs/LOKI_Persona_Spec.md
+      - TESLA: specs/TESLA_Persona_Spec.md

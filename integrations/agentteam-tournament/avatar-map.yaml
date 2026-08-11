@@ -1,0 +1,62 @@
+# Avatar-Tournament Concordance (machine-readable)
+# Mirrors docs/tournament/integration.md. That page is authoritative prose;
+# this file is authoritative data. Changes propagate from the page to here.
+version: "1.0"
+companion_repo: "https://github.com/PolymathWizard/AgentTeam-Tournament"
+
+phases:
+  pre_flight:
+    tournament_artifact: null
+    governing_avatars: [ENVISION, ORCHESTRATE]
+    rule: "Cost & Fit is a Meter Question; the Board schedules the run as a gate."
+  phase_0_brief_lock:
+    tournament_artifact: "brief.md"
+    governing_avatars: [DECIDE, OBSERVE]
+    rule: "Assumptions carry evidence tiers; the frozen rubric is a locked object."
+  phase_1_contestants:
+    tournament_artifact: "variants/{a,b,c}/"
+    governing_avatars: [ORIGINATE]
+    rule: "Three isolated contestants are the three-divergent-castings rule with runtime-enforced isolation."
+  phase_2_blind_judge:
+    tournament_artifact: "scorecard.md"
+    governing_avatars: [ORIGINATE]
+    rule: "The judge grades quality, never truth; factual challenges are packaged for VERIFY."
+  phase_3_synthesis:
+    tournament_artifact: "championship/"
+    governing_avatars: [ORIGINATE]
+    rule: "The champion is a casting, flagged CANDIDATE; the coherence veto is stress-rating discipline for borrowed organs."
+  phase_4_optimization:
+    tournament_artifact: "optimization.md"
+    governing_avatars: [ORIGINATE, ORCHESTRATE]
+    rule: "Pass cap and improvement gate are Turing Locks in miniature."
+  phase_5_delivery:
+    tournament_artifact: "decision-log.md"
+    governing_avatars: []
+    rule: "Delivery is arrival at the avatar gates, not the end of the ship sequence."
+
+post_tournament_gates:
+  - avatar: OBSERVE
+    action: "Annotate the champion; ES queue becomes the verification docket."
+  - avatar: DETECT
+    action: "Provenance Scan; synthesis output carries machine texture by definition."
+  - avatar: ADVERSARY
+    action: "Bound commission before external exposure; hardenings return to the forge."
+  - avatar: VERIFY
+    action: "Assay load-bearing claims; winning promotes nothing past STATED."
+  - avatar: DECIDE
+    action: "Stamp, scrap, or override; decision log and dockets meet on one desk."
+
+persistence:
+  avatar: SYNCHRONIZE
+  carried_objects:
+    - decision_logs
+    - transplant_lists
+    - fired_coherence_vetoes
+    - posture_performance
+    - rubric_calibrations
+
+jurisdiction:
+  - "The scorecard is not the stamp."
+  - "The blind judge is not the head."
+  - "Contestants are posture instances, not avatars."
+  - "Broken isolation is declared, not concealed."
